@@ -36,6 +36,8 @@ wheels/
 .env
 .env.local
 config.sh
+/reports/archive
+/reports/archive/*
 
 # Scratch output from list_repos_from_user_events.py
 temp_repositories_from_events.txt
